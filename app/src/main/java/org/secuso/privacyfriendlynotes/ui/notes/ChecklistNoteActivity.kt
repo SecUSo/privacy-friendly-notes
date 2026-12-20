@@ -137,6 +137,10 @@ class ChecklistNoteActivity : BaseNoteActivity(DbContract.NoteEntry.TYPE_CHECKLI
                 adapter.sortingOption = next
                 item.setIcon(icon)
             }
+            R.id.action_sort_unchecked -> {
+                val sortedItems = adapter.getItems().sortedWith { a, b -> a.state.compareTo(b.state) }
+                adapter.setItems(sortedItems)
+            }
             R.id.action_convert_to_note -> {
                 MaterialAlertDialogBuilder(ContextThemeWrapper(this@ChecklistNoteActivity, R.style.AppTheme_PopupOverlay_DialogAlert))
                     .setTitle(R.string.dialog_convert_to_text_title)

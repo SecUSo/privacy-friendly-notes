@@ -63,6 +63,7 @@
     <string name="action_delete_all_finished">Delete all done</string>
     <string name="action_mode_select_category">Select category</string>
     <string name="action_change_multiple_category">Change category</string>
+    <string name="action_sort_unchecked">Sort unchecked to the top</string>
     <string name="hint_name">Name</string>
     <string name="hint_note">Note</string>
     <string name="hint_new_item">New item</string>
